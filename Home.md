@@ -3,7 +3,7 @@ This project is for a creation of a full-stack web, in this case a web portfolio
 
 There are 2 parts of this project, the FrontEnd and BackEnd, therefore it is of distributed architecture.
 
-[See the front-end part here](https://github.com/FedeBayer/portfolio-FrontEnd/tree/main)
+[See the front-end part here](https://github.com/FedeBayer/portfolio-FrontEnd)
 
 This part focus on the BackEnd(database that stores the data and APIs to provide the information through the Internet).
 
