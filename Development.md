@@ -1,5 +1,6 @@
 # Database Entity Relation Diagram
-![EER Diagram](https://user-images.githubusercontent.com/89879671/182002295-c2787cdb-dc61-4f1c-b901-5c9350d3bfc9.png)
+![EER Diagram](https://user-images.githubusercontent.com/89879671/185709968-71f90688-ef85-45f5-9098-63bace46215e.png)
+
 
 
 # Class Diagram (UML)
