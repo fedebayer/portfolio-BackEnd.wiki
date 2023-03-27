@@ -15,7 +15,7 @@ During the development, it's practiced SCRUM, time management and UML diagrams.
 
 — Languages & technologies involved: MySQL, Java, Java Spring Boot, JPA, Swagger, Hibernate and JWT Security.
 
-— Tools & programs: IntelliJ IDEA, GIT, Firebase, Heroku and Clever Cloud.
+— Tools & programs: IntelliJ IDEA, GIT, Firebase, Heroku and Clever Cloud. UPDATE: The backend deploy was passed from Heroku to Koyeb.
 
 ![project2](https://user-images.githubusercontent.com/89879671/185709716-3ce45d4b-bcb5-4e48-b580-275060dd274c.png)
 
